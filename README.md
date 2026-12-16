@@ -6,3 +6,4 @@ def think(prompt: str) -> str:
     if prompt in kv_cache:
         return "already thought about this"
     return "prefilling..."
+67676767676767676767676767676767
